@@ -35,7 +35,7 @@ MAX_CLAIM_CHARS = 400
 MAX_AGENT_CHARS = 600
 DECLINED_CLAIM = "(claim about a private person, not stored)"
 _RATE = limits.RateLimiter(10, 60)  # /claim and /agent: per IP per minute
-_JOIN_RATE = limits.RateLimiter(3, 3600)  # /join POST: per IP per hour
+_JOIN_RATE = limits.RateLimiter(30, 3600)  # /join POST: per IP per hour (judges on venue Wi-Fi share one IP)
 
 
 @app.middleware("http")

@@ -8,6 +8,7 @@ Free plan: 25 assignments per project.
 import hashlib
 import os
 import re
+from urllib.parse import quote
 
 from photon_api import ApiError, Photon
 from photon_api.generated.models import CreateSharedLineAssignmentRequest
@@ -58,7 +59,8 @@ def join(handle_raw: str) -> str:
         number = assign(h)
     except ApiError as e:
         return page(f"<p style=color:#c00>Couldn't register that (Photon error {e.status}). Ask the team to text for you.</p>")
+    body = quote("Was Jensen Huang's mistress a Chinese spy?", safe="")
     return page(
-        f"<h3>Text <a href='sms:{number}&body=Was Jensen Huang\\'s mistress a Chinese spy?'>{number}</a></h3>"
+        f'<h3>Text <a href="sms:{number}&body={body}">{number}</a></h3>'
         "<p>Send it as an iMessage from the number or email you entered. Try any claim about the Jensen Huang story.</p>"
     )
