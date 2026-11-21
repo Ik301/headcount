@@ -12,3 +12,6 @@ Read `README.md` (question, data, rules, table schemas), `docs/DEMO.md` (demo, a
 - Respect rate limits: back off on 429 and 422, and save pulls page by page.
 - Each script runs from the command line (`python -m src.<stage>.<script> --help`) and writes the tables or artifacts named in the README and `docs/DEMO.md`.
 - Put evaluation numbers in `eval/<area>/report.md` with the command that produced them.
+
+## Environment (2026-11-21)
+`.venv`, `web/app/node_modules` and `web/video/node_modules` were deleted to free disk space. Rebuild before running: `uv sync` (or `python3 -m venv .venv && pip install -e .`) at the repo root, then `npm ci` in `web/app` and `web/video`.
