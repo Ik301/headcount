@@ -29,7 +29,7 @@ VOICES = {
     "eric": "cjVigY5qzO86Huf0OWal",   # Eric - Smooth, Trustworthy
 }
 DEFAULT_MODEL = "eleven_multilingual_v2"
-SETTINGS = {"stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": True, "speed": 1.0}
+SETTINGS = {"stability": 0.4, "similarity_boost": 0.75, "style": 0.25, "use_speaker_boost": True, "speed": 0.97}
 
 
 def api_key():
@@ -107,7 +107,10 @@ def main():
     ap.add_argument("--model", default=DEFAULT_MODEL)
     ap.add_argument("--script", help="JSON list of {id, text, voice?, previous_text?, next_text?}")
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--settings", help='JSON override of voice_settings, e.g. {"stability":0.35}')
     a = ap.parse_args()
+    if a.settings:
+        SETTINGS.update(json.loads(a.settings))
     items = json.load(open(a.script)) if a.script else [{"id": a.id, "text": a.text, "voice": a.voice}]
     if any(not re.fullmatch(r"[\w.-]+", i["id"] or "") for i in items):
         sys.exit("each item needs an id made of letters, digits, - . _")

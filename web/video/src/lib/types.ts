@@ -1,12 +1,15 @@
 // Shapes of the JSON written by capture/capture.py and tts/tts.py, plus the edit spec.
 
+/** One Bezier piece of a hand-like move (see capture.py plan_move). */
+export type MoveSeg = {p0: [number, number]; c1: [number, number]; c2: [number, number]; p1: [number, number]; k: number; dur: number};
+
 export type Box = {x: number; y: number; width: number; height: number};
 
 export type CaptureEvent =
   | {t: number; type: 'cursor'; x: number; y: number}
-  | {t: number; type: 'move'; t1: number; from: [number, number]; to: [number, number]; easing: string; arc: number}
+  | {t: number; type: 'move'; t1: number; from: [number, number]; to: [number, number]; segs?: MoveSeg[]; easing?: string; arc?: number}
   | {t: number; type: 'click'; x: number; y: number}
-  | {t: number; type: 'type'; t1: number; text: string; box?: Box}
+  | {t: number; type: 'type'; t1: number; text: string; keys?: number[]; box?: Box}
   | {t: number; type: 'scroll'; t1: number; dy: number}
   | {t: number; type: 'focus'; label: string; box: Box}
   | {t: number; type: 'mark'; label: string};

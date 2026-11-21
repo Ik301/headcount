@@ -23,7 +23,7 @@ export const Cursor: React.FC<{x: number; y: number; press: number; size?: numbe
   );
 };
 
-export const ClickRipple: React.FC<{x: number; y: number; age: number}> = ({x, y, age}) => {
+export const ClickRipple: React.FC<{x: number; y: number; age: number; rgb?: string}> = ({x, y, age, rgb = '217,71,43'}) => {
   if (age < 0 || age > 0.55) return null;
   const u = age / 0.55;
   const r = 10 + 34 * u;
@@ -36,8 +36,8 @@ export const ClickRipple: React.FC<{x: number; y: number; age: number}> = ({x, y
         width: 2 * r,
         height: 2 * r,
         borderRadius: '50%',
-        border: '3px solid rgba(217,71,43,0.85)',
-        background: 'rgba(217,71,43,0.12)',
+        border: `3px solid rgba(${rgb},0.8)`,
+        background: `rgba(${rgb},0.10)`,
         opacity: 1 - u,
         pointerEvents: 'none',
       }}

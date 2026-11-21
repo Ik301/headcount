@@ -1,0 +1,10 @@
+{
+ "prompt": "Nylon-string guitar playing a simple fingerpicked pattern in a minor-leaning key, soft brushed snare, a single upright bass note every bar. Instrumental underscore for a documentary about reading data. About 80 bpm, steady and understated, dry close-mic'd room sound with a little tape warmth. Sparse arrangement with lots of space between notes. One slow evolving idea, no chorus, no build, no risers, no drop, no cymbal swells, no synth pads, no electronic drums, no vocals, no choir. Stays quiet enough to sit under a narrator.",
+ "ms": 135000,
+ "model": "music_v2_5",
+ "headers": {
+  "song-id": "UuQcS5n9Lk7WjdQfF9RZ",
+  "x-trace-id": "dd6a4b43cc73e89d422ee7f21343625e",
+  "x-region": "us-central1"
+ }
+}

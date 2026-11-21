@@ -1,0 +1,54 @@
+[
+ {
+  "id": "d01-open",
+  "text": "Jensen Huang resigned from Nvidia last week, and Bluesky had a theory about why. We texted it to a number."
+ },
+ {
+  "id": "d02-flood",
+  "text": "In nine days, about 20,000 accounts posted more than 46,000 times. When that many people repeat something, it starts to feel like everyone agrees. And with AI, a crowd is cheap. So how many of those voices are real?"
+ },
+ {
+  "id": "d03a-came",
+  "text": "Here's what came back. 2% of the posts making that claim come from likely automated accounts, against 4.5% across the whole story."
+ },
+ {
+  "id": "d03b-card",
+  "text": "Then a chart that shows where that sits."
+ },
+ {
+  "id": "d03c-menu",
+  "text": "And a menu, so we ask for more. It doesn't say whether the claim is true, just who's pushing it."
+ },
+ {
+  "id": "d04a-type",
+  "text": "The website runs the same check. Type the claim, hit Check."
+ },
+ {
+  "id": "d04b-dots",
+  "text": "Then step through the dots and watch the crowd sort into narratives, and then into the likely automated accounts."
+ },
+ {
+  "id": "d05-story",
+  "text": "Across the week, about one post in 22 came from a likely automated account. Jokes and memes had almost none. Accounts relaying the news leaned a little higher, but not by a clear margin. The Washington Post said bots were defending Huang on Bluesky. We found no sign of that: 4.8%, about the same as the 4.5% baseline."
+ },
+ {
+  "id": "d06-news",
+  "text": "We also read ten newsrooms. 54% of their headlines hedged the spy claim. Half the Bluesky posts that shared a link kept the hedge. When people retold it in their own words, only 29% did."
+ },
+ {
+  "id": "d07-live",
+  "text": "Any other story works too. It searches Bluesky live, which took 13 to 26 seconds in our tests. This is sped up."
+ },
+ {
+  "id": "d08-method",
+  "text": "To check the model, we gave it accounts that say they're bots. Its top 100 picks caught more than a third of them. Posting rate alone catches 4.5%, so that's about eight times better. On operators it had never seen, 23%."
+ },
+ {
+  "id": "d09-game",
+  "text": "Think you can do better? Twenty public accounts, and you call which ones look automated."
+ },
+ {
+  "id": "d10-close",
+  "text": "Volume is not consensus."
+ }
+]

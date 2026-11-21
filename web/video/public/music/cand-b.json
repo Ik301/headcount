@@ -1,0 +1,10 @@
+{
+ "prompt": "Felt-muted upright piano with a few unhurried chords and sparse single-note melody, soft brushes on a snare, warm low double bass. Instrumental underscore for a documentary about reading data. About 80 bpm, steady and understated, dry close-mic'd room sound with a little tape warmth. Sparse arrangement with lots of space between notes. One slow evolving idea, no chorus, no build, no risers, no drop, no cymbal swells, no synth pads, no electronic drums, no vocals, no choir. Stays quiet enough to sit under a narrator.",
+ "ms": 135000,
+ "model": "music_v2_5",
+ "headers": {
+  "song-id": "f6mEj9T9vInNVo0oTIdb",
+  "x-trace-id": "ae148f9361403ad93b5c68a9748acc27",
+  "x-region": "us-central1"
+ }
+}
